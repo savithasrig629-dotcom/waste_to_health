@@ -36,3 +36,6 @@ To develop an automatic solar tracking system that improves solar energy collect
 Conclusion
 
 The Smart Solar Tracking System demonstrates how Arduino-based automation can be used to improve solar energy utilization and support a greener and more sustainable future.
+## Project Image
+
+![Waste to Health](IMG_20260906_153614.jpg)
